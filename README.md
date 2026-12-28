@@ -1,6 +1,6 @@
 <h2 align="center">👋 Olá, bem-vindo(a) ao meu GitHub!</h2>
 
-* Sou Lucas Bardeli, estudante de Desenvolvimento de Software Multiplataforma na Fatec Jahu e atualmente estagiário de TI na Integrale Gestão Empresarial com cerca de dois anos e meio de experiência prática entre estudos, projetos e atuação profissional.
+* Sou Lucas Bardeli, estudante de Desenvolvimento de Software Multiplataforma na Fatec Jahu, com experiência profissional em TI e cerca de três anos de vivência prática entre estudos, projetos e atuação no mercado de tecnologia.
 * Neste perfil você encontrará os projetos que desenvolvi, atividades da Fatec Jahu, estudos, cursos e experimentos que fazem parte da minha evolução como desenvolvedor.
 * Também possuo nível intermediário de inglês, o que me permite estudar por meio de documentação técnica, acompanhar conteúdos internacionais e ampliar constantemente meu aprendizado.
 
